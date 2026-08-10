@@ -29,6 +29,7 @@ requirements:
     - rioxarray >=0.16.0
     - numpy
     - numba
+    - scipy
     - matplotlib-base
 
 tests:
