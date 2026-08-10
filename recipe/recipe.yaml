@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: glacier-strain-tools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/glacier-strain-tools/glacier_strain_tools-${{ version }}.tar.gz
-  sha256: d48f65aa9ec5433582c3b400e2596f6f32a517ca27ad3ceb5e411b02ea5b5652
+  sha256: d3451d24138231b82a17df87476d00795fcbfd7e1b0b9d7136018a3ef49ea959
 
 build:
   number: 0
@@ -29,6 +29,7 @@ requirements:
     - rioxarray >=0.16.0
     - numpy
     - numba
+    - scipy
     - matplotlib-base
 
 tests:
